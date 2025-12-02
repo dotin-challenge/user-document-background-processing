@@ -1,15 +1,15 @@
 ﻿using Hangfire;
 using Microsoft.Extensions.Logging;
-using UserManagement.Application.Services;
+using UserManagement.Application.Interfaces;
 using UserManagement.Infrastructure.Hangfire;
 
-namespace UserManagement.Application.Jobs;
+namespace UserManagement.Application.Services;
 
-public class CompletionJob
+public class CompletionJob: ICompletionJob
 {
-    private readonly UserService _users;
+    private readonly IUserService _users;
 	private readonly ILogger<CompletionJob> _logger;
-	public CompletionJob(UserService users, ILogger<CompletionJob> logger)
+	public CompletionJob(IUserService users, ILogger<CompletionJob> logger)
 	{
 		_users = users;
 		_logger = logger;

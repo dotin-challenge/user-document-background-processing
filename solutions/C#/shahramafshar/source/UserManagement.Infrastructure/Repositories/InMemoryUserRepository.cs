@@ -1,5 +1,6 @@
 ﻿using System.Collections.Concurrent;
 using UserManagement.Domain.Models;
+using UserManagement.Domain.Repositories;
 
 namespace UserManagement.Infrastructure.Repositories;
 

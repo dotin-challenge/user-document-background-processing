@@ -1,16 +1,16 @@
 ﻿using Hangfire;
 using Microsoft.Extensions.Logging;
-using UserManagement.Application.Services;
+using UserManagement.Application.Interfaces;
 using UserManagement.Infrastructure.Hangfire;
 
-namespace UserManagement.Application.Jobs;
+namespace UserManagement.Application.Services;
 
-public class WelcomeJob
+public class WelcomeJob: IWelcomeJob
 {
-    private readonly UserService _users;
+    private readonly IUserService _users;
 	private readonly ILogger<WelcomeJob> _logger;
 
-	public WelcomeJob(UserService users, ILogger<WelcomeJob> logger)
+	public WelcomeJob(IUserService users, ILogger<WelcomeJob> logger)
 	{
 		_users = users;
 		_logger = logger;

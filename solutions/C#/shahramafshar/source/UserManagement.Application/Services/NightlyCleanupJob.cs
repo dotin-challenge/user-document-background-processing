@@ -1,10 +1,12 @@
 ﻿using Microsoft.Extensions.Logging;
+using UserManagement.Application.Interfaces;
 using UserManagement.Domain.Enums;
+using UserManagement.Domain.Repositories;
 using UserManagement.Infrastructure.Repositories;
 
-namespace UserManagement.Application.Jobs;
+namespace UserManagement.Application.Services;
 
-public class NightlyCleanupJob
+public class NightlyCleanupJob: INightlyCleanupJob
 {
     private readonly IUserRepository _users;
     private readonly IFileRepository _files;

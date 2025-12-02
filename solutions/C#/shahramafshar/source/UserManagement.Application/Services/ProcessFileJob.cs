@@ -1,22 +1,24 @@
 ﻿using Hangfire;
 using Microsoft.Extensions.Logging;
-using UserManagement.Application.Services;
+using UserManagement.Application.Interfaces;
 using UserManagement.Domain.Enums;
 using UserManagement.Infrastructure.Hangfire;
 
-namespace UserManagement.Application.Jobs;
+namespace UserManagement.Application.Services;
 
-public class ProcessFileJob
+public class ProcessFileJob: IProcessFileJob
 {
-    private readonly UserService _users;
-    private readonly FileService _files;
+    private readonly IUserService _users;
+    private readonly IFileService _files;
 	private readonly ILogger<ProcessFileJob> _logger;
 
-	public ProcessFileJob(UserService users, FileService files, ILogger<ProcessFileJob> logger)
+
+	public ProcessFileJob(IUserService users, IFileService files, ILogger<ProcessFileJob> logger)
 	{
 		_users = users;
 		_files = files;
 		_logger = logger;
+
 	}
 
 	[AutomaticRetry(Attempts = RetryPolicy.Attempts, DelaysInSeconds = new[] { 0, 300, 600 })]
@@ -47,7 +49,7 @@ public class ProcessFileJob
             _users.Update(user);
 
             // ثبت Job پیام تکمیلی
-            BackgroundJob.Enqueue<CompletionJob>(j => j.SendAsync(userId));
+            BackgroundJob.Enqueue<ICompletionJob>(j => j.SendAsync(userId));
         }
         catch (Exception ex)
         {

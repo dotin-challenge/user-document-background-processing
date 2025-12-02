@@ -1,8 +1,9 @@
 ﻿using Hangfire;
 using Hangfire.SqlServer;
 using Serilog;
-using UserManagement.Application.Jobs;
+using UserManagement.Application.Interfaces;
 using UserManagement.Application.Services;
+using UserManagement.Domain.Repositories;
 using UserManagement.Infrastructure.Repositories;
 
 
@@ -44,14 +45,14 @@ builder.Services.AddHangfireServer();
 // --- وابستگی‌ها ---
 builder.Services.AddSingleton<IUserRepository, InMemoryUserRepository>();
 builder.Services.AddSingleton<IFileRepository, FileSystemRepository>();
-builder.Services.AddScoped<UserService>();
-builder.Services.AddScoped<FileService>();
+builder.Services.AddScoped<IUserService, UserService>();
+builder.Services.AddScoped<IFileService,FileService>();
 
 // --- Jobها ---
-builder.Services.AddScoped<WelcomeJob>();
-builder.Services.AddScoped<ProcessFileJob>();
-builder.Services.AddScoped<CompletionJob>();
-builder.Services.AddScoped<NightlyCleanupJob>();
+builder.Services.AddScoped<IWelcomeJob,WelcomeJob>();
+builder.Services.AddScoped<IProcessFileJob,ProcessFileJob>();
+builder.Services.AddScoped<ICompletionJob, CompletionJob>();
+builder.Services.AddScoped<INightlyCleanupJob, NightlyCleanupJob>();
 
 
 var app = builder.Build();
