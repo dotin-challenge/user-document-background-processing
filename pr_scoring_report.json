@@ -1,0 +1,275 @@
+[
+  {
+    "pr_number": 5,
+    "user": "parsapanahpoor",
+    "created_at": "2025-12-03T19:57:40Z",
+    "total_score": 94.0,
+    "breakdown": {
+      "correctness": {
+        "score": 40.0,
+        "max": 40.0,
+        "reasons": "\u2713 Has C# project structure\n    \u2713 Has API endpoint implementation\n    \u2713 Uses background job library\n    \u2713 Has delayed job implementation\n    \u2713 Has recurring/nightly cleanup job\n    \u2713 Has file upload handling\n    \u2713 Has data persistence"
+      },
+      "code_quality": {
+        "score": 25.0,
+        "max": 25.0,
+        "reasons": "\u2713 Has layered architecture\n    \u2713 Uses dependency injection\n    \u2713 Has error handling\n    \u2713 Has logging\n    \u2713 Has configuration management\n    \u2713 Has unit tests\n    \u2713 Uses async/await"
+      },
+      "retry_logic": {
+        "score": 10.0,
+        "max": 10.0,
+        "reasons": "\u2713 Has retry mechanism\n    \u2713 Has 5-minute retry interval\n    \u2713 Has 10-minute retry interval"
+      },
+      "api_observability": {
+        "score": 10.0,
+        "max": 10.0,
+        "reasons": "\u2713 Uses proper API responses\n    \u2713 Has API documentation\n    \u2713 Has health checks\n    \u2713 Has observability"
+      },
+      "documentation": {
+        "score": 5.0,
+        "max": 5.0,
+        "reasons": "\u2713 Has README documentation\n    \u2713 Has code comments"
+      },
+      "early_submission": {
+        "score": 4.0,
+        "max": 5.0,
+        "reasons": "\u2713 Submitted 4.2 days early"
+      }
+    },
+    "files_changed": 36
+  },
+  {
+    "pr_number": 6,
+    "user": "Saeed-Abbasi1992",
+    "created_at": "2025-12-05T13:55:54Z",
+    "total_score": 93.0,
+    "breakdown": {
+      "correctness": {
+        "score": 40.0,
+        "max": 40.0,
+        "reasons": "\u2713 Has C# project structure\n    \u2713 Has API endpoint implementation\n    \u2713 Uses background job library\n    \u2713 Has delayed job implementation\n    \u2713 Has recurring/nightly cleanup job\n    \u2713 Has file upload handling\n    \u2713 Has data persistence"
+      },
+      "code_quality": {
+        "score": 25.0,
+        "max": 25.0,
+        "reasons": "\u2713 Has layered architecture\n    \u2713 Uses dependency injection\n    \u2713 Has error handling\n    \u2713 Has logging\n    \u2713 Has configuration management\n    \u2713 Has unit tests\n    \u2713 Uses async/await"
+      },
+      "retry_logic": {
+        "score": 10.0,
+        "max": 10.0,
+        "reasons": "\u2713 Has retry mechanism\n    \u2713 Has 5-minute retry interval\n    \u2713 Has 10-minute retry interval"
+      },
+      "api_observability": {
+        "score": 10.0,
+        "max": 10.0,
+        "reasons": "\u2713 Uses proper API responses\n    \u2713 Has API documentation\n    \u2713 Has health checks\n    \u2713 Has observability"
+      },
+      "documentation": {
+        "score": 5.0,
+        "max": 5.0,
+        "reasons": "\u2713 Has README documentation\n    \u2713 Has code comments"
+      },
+      "early_submission": {
+        "score": 3.0,
+        "max": 5.0,
+        "reasons": "\u2713 Submitted 2.4 days early"
+      }
+    },
+    "files_changed": 54
+  },
+  {
+    "pr_number": 1,
+    "user": "KevinMKM",
+    "created_at": "2025-12-01T06:46:36Z",
+    "total_score": 88.0,
+    "breakdown": {
+      "correctness": {
+        "score": 40.0,
+        "max": 40.0,
+        "reasons": "\u2713 Has C# project structure\n    \u2713 Has API endpoint implementation\n    \u2713 Uses background job library\n    \u2713 Has delayed job implementation\n    \u2713 Has recurring/nightly cleanup job\n    \u2713 Has file upload handling\n    \u2713 Has data persistence"
+      },
+      "code_quality": {
+        "score": 20.0,
+        "max": 25.0,
+        "reasons": "\u2713 Has layered architecture\n    \u2713 Uses dependency injection\n    \u2713 Has error handling\n    \u2713 Has logging\n    \u2713 Has configuration management\n    \u2717 Missing tests\n    \u2713 Uses async/await"
+      },
+      "retry_logic": {
+        "score": 10.0,
+        "max": 10.0,
+        "reasons": "\u2713 Has retry mechanism\n    \u2713 Has 5-minute retry interval\n    \u2713 Has 10-minute retry interval"
+      },
+      "api_observability": {
+        "score": 8.0,
+        "max": 10.0,
+        "reasons": "\u2713 Uses proper API responses\n    \u2713 Has API documentation\n    \u2717 Missing health checks\n    \u2713 Has observability"
+      },
+      "documentation": {
+        "score": 5.0,
+        "max": 5.0,
+        "reasons": "\u2713 Has README documentation\n    \u2713 Has code comments"
+      },
+      "early_submission": {
+        "score": 5.0,
+        "max": 5.0,
+        "reasons": "\u2713 Submitted 6.7 days early (full bonus)"
+      }
+    },
+    "files_changed": 32
+  },
+  {
+    "pr_number": 4,
+    "user": "arash-mosavi",
+    "created_at": "2025-12-02T18:32:01Z",
+    "total_score": 88.0,
+    "breakdown": {
+      "correctness": {
+        "score": 40.0,
+        "max": 40.0,
+        "reasons": "\u2713 Has C# project structure\n    \u2713 Has API endpoint implementation\n    \u2713 Uses background job library\n    \u2713 Has delayed job implementation\n    \u2713 Has recurring/nightly cleanup job\n    \u2713 Has file upload handling\n    \u2713 Has data persistence"
+      },
+      "code_quality": {
+        "score": 22.0,
+        "max": 25.0,
+        "reasons": "\u2713 Has layered architecture\n    \u2713 Uses dependency injection\n    \u2717 Limited error handling\n    \u2713 Has logging\n    \u2713 Has configuration management\n    \u2713 Has unit tests\n    \u2713 Uses async/await"
+      },
+      "retry_logic": {
+        "score": 10.0,
+        "max": 10.0,
+        "reasons": "\u2713 Has retry mechanism\n    \u2713 Has 5-minute retry interval\n    \u2713 Has 10-minute retry interval"
+      },
+      "api_observability": {
+        "score": 8.0,
+        "max": 10.0,
+        "reasons": "\u2713 Uses proper API responses\n    \u2713 Has API documentation\n    \u2717 Missing health checks\n    \u2713 Has observability"
+      },
+      "documentation": {
+        "score": 4.0,
+        "max": 5.0,
+        "reasons": "\u2713 Has README documentation\n    ~ Has some code comments"
+      },
+      "early_submission": {
+        "score": 4.0,
+        "max": 5.0,
+        "reasons": "\u2713 Submitted 5.2 days early"
+      }
+    },
+    "files_changed": 46
+  },
+  {
+    "pr_number": 2,
+    "user": "ShahramAfshar",
+    "created_at": "2025-12-02T07:03:15Z",
+    "total_score": 87.0,
+    "breakdown": {
+      "correctness": {
+        "score": 40.0,
+        "max": 40.0,
+        "reasons": "\u2713 Has C# project structure\n    \u2713 Has API endpoint implementation\n    \u2713 Uses background job library\n    \u2713 Has delayed job implementation\n    \u2713 Has recurring/nightly cleanup job\n    \u2713 Has file upload handling\n    \u2713 Has data persistence"
+      },
+      "code_quality": {
+        "score": 20.0,
+        "max": 25.0,
+        "reasons": "\u2713 Has layered architecture\n    \u2713 Uses dependency injection\n    \u2713 Has error handling\n    \u2713 Has logging\n    \u2713 Has configuration management\n    \u2717 Missing tests\n    \u2713 Uses async/await"
+      },
+      "retry_logic": {
+        "score": 10.0,
+        "max": 10.0,
+        "reasons": "\u2713 Has retry mechanism\n    \u2713 Has 5-minute retry interval\n    \u2713 Has 10-minute retry interval"
+      },
+      "api_observability": {
+        "score": 8.0,
+        "max": 10.0,
+        "reasons": "\u2713 Uses proper API responses\n    \u2713 Has API documentation\n    \u2717 Missing health checks\n    \u2713 Has observability"
+      },
+      "documentation": {
+        "score": 5.0,
+        "max": 5.0,
+        "reasons": "\u2713 Has README documentation\n    \u2713 Has code comments"
+      },
+      "early_submission": {
+        "score": 4.0,
+        "max": 5.0,
+        "reasons": "\u2713 Submitted 5.7 days early"
+      }
+    },
+    "files_changed": 34
+  },
+  {
+    "pr_number": 3,
+    "user": "Saffarnejad",
+    "created_at": "2025-12-02T09:43:37Z",
+    "total_score": 87.0,
+    "breakdown": {
+      "correctness": {
+        "score": 40.0,
+        "max": 40.0,
+        "reasons": "\u2713 Has C# project structure\n    \u2713 Has API endpoint implementation\n    \u2713 Uses background job library\n    \u2713 Has delayed job implementation\n    \u2713 Has recurring/nightly cleanup job\n    \u2713 Has file upload handling\n    \u2713 Has data persistence"
+      },
+      "code_quality": {
+        "score": 20.0,
+        "max": 25.0,
+        "reasons": "\u2713 Has layered architecture\n    \u2713 Uses dependency injection\n    \u2713 Has error handling\n    \u2713 Has logging\n    \u2713 Has configuration management\n    \u2717 Missing tests\n    \u2713 Uses async/await"
+      },
+      "retry_logic": {
+        "score": 10.0,
+        "max": 10.0,
+        "reasons": "\u2713 Has retry mechanism\n    \u2713 Has 5-minute retry interval\n    \u2713 Has 10-minute retry interval"
+      },
+      "api_observability": {
+        "score": 8.0,
+        "max": 10.0,
+        "reasons": "\u2713 Uses proper API responses\n    \u2713 Has API documentation\n    \u2717 Missing health checks\n    \u2713 Has observability"
+      },
+      "documentation": {
+        "score": 5.0,
+        "max": 5.0,
+        "reasons": "\u2713 Has README documentation\n    \u2713 Has code comments"
+      },
+      "early_submission": {
+        "score": 4.0,
+        "max": 5.0,
+        "reasons": "\u2713 Submitted 5.6 days early"
+      }
+    },
+    "files_changed": 34
+  },
+  {
+    "pr_number": 7,
+    "user": "habib-asgharzade",
+    "created_at": "2025-12-07T10:30:39Z",
+    "total_score": 84.0,
+    "breakdown": {
+      "correctness": {
+        "score": 40.0,
+        "max": 40.0,
+        "reasons": "\u2713 Has C# project structure\n    \u2713 Has API endpoint implementation\n    \u2713 Uses background job library\n    \u2713 Has delayed job implementation\n    \u2713 Has recurring/nightly cleanup job\n    \u2713 Has file upload handling\n    \u2713 Has data persistence"
+      },
+      "code_quality": {
+        "score": 20.0,
+        "max": 25.0,
+        "reasons": "\u2713 Has layered architecture\n    \u2713 Uses dependency injection\n    \u2713 Has error handling\n    \u2713 Has logging\n    \u2713 Has configuration management\n    \u2717 Missing tests\n    \u2713 Uses async/await"
+      },
+      "retry_logic": {
+        "score": 10.0,
+        "max": 10.0,
+        "reasons": "\u2713 Has retry mechanism\n    \u2713 Has 5-minute retry interval\n    \u2713 Has 10-minute retry interval"
+      },
+      "api_observability": {
+        "score": 8.0,
+        "max": 10.0,
+        "reasons": "\u2713 Uses proper API responses\n    \u2713 Has API documentation\n    \u2717 Missing health checks\n    \u2713 Has observability"
+      },
+      "documentation": {
+        "score": 5.0,
+        "max": 5.0,
+        "reasons": "\u2713 Has README documentation\n    \u2713 Has code comments"
+      },
+      "early_submission": {
+        "score": 1.0,
+        "max": 5.0,
+        "reasons": "~ Submitted 0.6 days early"
+      }
+    },
+    "files_changed": 64
+  }
+]
