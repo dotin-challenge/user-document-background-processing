@@ -16,17 +16,6 @@ import subprocess
 import sys
 from datetime import datetime, timezone
 from typing import Dict, List, Tuple
-import re
-
-# Evaluation weights
-WEIGHTS = {
-    "correctness": 0.40,
-    "code_quality": 0.25,
-    "retry_logic": 0.10,
-    "api_observability": 0.10,
-    "documentation": 0.05,
-    "early_submission": 0.05
-}
 
 # PR details from GitHub API
 PRS = [
@@ -39,7 +28,6 @@ PRS = [
     {"number": 7, "user": "habib-asgharzade", "created_at": "2025-12-07T10:30:39Z", "sha": "d68ae05882b137820aad73535df68f3b4d7a81c8"},
 ]
 
-from datetime import timezone
 DEADLINE = datetime.fromisoformat("2025-12-07T23:59:59+00:00")
 START_DATE = datetime.fromisoformat("2025-11-30T00:00:00+00:00")
 
